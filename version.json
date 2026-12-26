@@ -1,14 +1,17 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-26T02:40:00-03:00",
+  "updated_at": "2026-12-26T02:55:00-03:00",
   "allowed_discord_ids": ["1228951745279954948"],
-  "plugin": {"download_url": "", "sha256": ""},
+  "plugin": {
+    "download_url": "https://github.com/xluizinho087-git/pixrelay-releases/releases/download/v1.0.0/pixrelay-plugin-1.0.0.zip",
+    "sha256": "e455221512fe316bbd02eb9cf6858f87e05ff7a4c2da68d11f21ee423da4f97f"
+  },
   "server": {
     "download_url": "https://github.com/xluizinho087-git/pixrelay-releases/releases/download/v1.0.0/pixrelay-server-1.0.0.zip",
-    "sha256": "1624CCD235C5C91D719947D03A24503FE4E5ECEDACDE163F64075E4270A79DA4"
+    "sha256": "1624ccd235c5c91d719947d03a24503fe4e5ecedacde163f64075e4270a79da4"
   },
   "installer": {
     "download_url": "https://github.com/xluizinho087-git/pixrelay-releases/releases/download/v1.0.0/PixRelay-Instalador-1.0.0.zip",
-    "sha256": "3909ADC5D245CC6A5AD1D3BEEEFD29B2A61F1F34DDCF1AC9008468144C5E1937"
+    "sha256": "3909adc5d245cc6a5ad1d3beeefd29b2a61f1f34ddcf1ac9008468144c5e1937"
   }
 }
