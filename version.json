@@ -1,7 +1,7 @@
 {
   "version": "1.0.1",
   "updated_at": "2026-12-26T02:50:00-03:00",
-  "allowed_discord_ids": ["1228951745279954948", "1100095254092328991"],
+  "allowed_discord_ids": ["1228951745279954948", "1100095254092328991", "587123675493302286"],
   "pacote": {
     "version": "1.1.6",
     "download_url": "https://github.com/xluizinho087-git/pixrelay-releases/raw/v1.1.6/pixrelay-pacote-1.1.6.zip",
