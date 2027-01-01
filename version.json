@@ -3,9 +3,9 @@
   "updated_at": "2026-12-26T02:50:00-03:00",
   "allowed_discord_ids": ["1228951745279954948", "1100095254092328991", "587123675493302286"],
   "pacote": {
-    "version": "1.1.6",
-    "download_url": "https://github.com/xluizinho087-git/pixrelay-releases/raw/v1.1.6/pixrelay-pacote-1.1.6.zip",
-    "sha256": "133fa7782fd4cb1bed6907d64394224bf3771665b45598496f4c84709c82c635"
+    "version": "1.1.7",
+    "download_url": "https://github.com/xluizinho087-git/pixrelay-releases/raw/v1.1.7/pixrelay-pacote-1.1.7.zip",
+    "sha256": "e10c57838eaee300c3be540d6e14d74f52f060752b7ace97378302550195bbae"
   },
   "plugin": {
     "download_url": "https://github.com/xluizinho087-git/pixrelay-releases/releases/download/v1.0.1/pixrelay-plugin-1.0.1.zip",
